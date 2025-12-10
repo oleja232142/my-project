@@ -1,0 +1,59 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #fafafa;
+}
+
+.app {
+  max-width: 400px;
+  margin: 0 auto;
+  background: white;
+  min-height: 100vh;
+  border: 1px solid #dbdbdb;
+}
+
+.header {
+  padding: 15px;
+  text-align: center;
+  font-weight: bold;
+  font-size: 20px;
+  border-bottom: 1px solid #dbdbdb;
+}
+
+.feed {
+  padding: 10px;
+}
+
+.post {
+  background: white;
+  border: 1px solid #dbdbdb;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  padding: 10px;
+}
+
+.like {
+  color: #e1306c;
+  cursor: pointer;
+  margin-top: 5px;
+}
+
+.add-post {
+  display: flex;
+  border-top: 1px solid #dbdbdb;
+}
+
+.add-post input {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  outline: none;
+}
+
+.add-post button {
+  background: #3897f0;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  cursor: pointer;
+}
